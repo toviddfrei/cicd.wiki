@@ -5,6 +5,7 @@ Métodos de desarrollo de software moderno, en definitiva, es establecer unos pa
 Este contenido lo voy a distribuir en varias secciones:
 
 - [¿Qué es la integración continua?](https://github.com/toviddfrei/cicd/wiki/Integration-continuos-(CI))
+>**La integración continua es una práctica recomendada clave en DevOps. Como primera etapa del proceso de automatización en el ciclo de vida del desarrollo, los desarrolladores integran sus cambios de código de manera temprana y frecuente en un repositorio de código fuente compartido. Este repositorio compartido es la solución para tener demasiadas iteraciones separadas de un software o aplicación en desarrollo al mismo tiempo**
 - DevOps, ¿qué es?
   - ¿De qué Herramientas dispone DevOps?
 - CI, integración, entrega e implementación continua, ¿son lo mismo?
