@@ -1,2 +1,3 @@
-¿Qué es el ciclo de vida del desarrollo de software?
+## ¿Qué es el ciclo de vida del desarrollo de software?
 
+El ciclo de vida del desarrollo de software. Lo definimos como un proceso complicado. Que incluye una variedad de personas, Responsabilidades y habilidades. Y DevOps, desarrollo y operaciones, Describe los pasos del ciclo de vida del desarrollo de software. Más allá de escribir el código. Dos aspectos importantes de DevOps son integración continua al agregar actualizaciones y las mejoras en el software ocurren constantemente, seguido de entrega continua, que consiste en probar cambios en el software e implementarlos tan pronto como se verifiquen. Las prácticas de DevOps proporcionan una entrega de software más rápida, colaboración mejorada y mayor confiabilidad, Todos ellos son clave para el éxito. En el mundo en rápida evolución de las aplicaciones de software.
