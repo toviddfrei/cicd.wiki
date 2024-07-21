@@ -1,3 +1,9 @@
 ## CD, entrega e implementación continua.
 
 Entrega continua y despliegue continuo son dos prácticas de desarrollo de software que ayudan a los equipos a entregar software con mayor frecuencia y fiabilidad. La entrega continua es una práctica de desarrollo de software que automatiza la construcción, prueba, y proceso de implementación de software. Cada cambio en el código se construye, se prueba,y empaquetado para implementaciones. Esto significa que un equipo puede liberar Una nueva versión de su software en cualquier momento con solo presionar un botón. La entrega continua es una buena opción para los equipos que necesitan lanzar software de forma frecuente y confiable. La entrega continua es una combinación de infraestructura automatizada y recursos en la nube que garantizan que se entreguen las actualizaciones a las computadoras de los usuarios apropiados y a los servidores en la nube.
+
+Entrega continua y despliegue continuo son como líneas de montaje para implementaciones de software. Con la entrega continua, automatizas la construcción, procesos de prueba y empaquetado para su nuevo software. Esto le permite lanzar nuevas funciones y correcciones de errores a sus clientes de forma rápida y eficiente. La implementación continua requiere una entrega continua un paso mas alla automatizando la implementación de código en producción. Con la implementación continua, puedes lanzar nuevas funciones y correcciones de errores para sus clientes tan pronto como estén listos sin ninguna intervención manual.
+
+La implementación continua es una extensión de entrega continua, que automatiza la construcción, prueba, y proceso de empaquetado de software.
+
+La entrega continua se define como la práctica de automatizar el proceso de entrega para garantizar el software Puede liberarse a producción en cualquier momento. Es el proceso de lanzar actualizaciones de software, parches y nuevas versiones cada vez que el código cambia.
