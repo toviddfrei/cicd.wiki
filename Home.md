@@ -16,7 +16,10 @@ Este contenido lo voy a distribuir en varias secciones:
 
 >**La automatización es una función de programación, que permite rutinas continuas y a menudo repetitivas para escalar, detectar errores, y reducir la necesidad de intervención humana. Reduce errores programáticamente concentrándose y ejecutando cada tarea, aislándolos efectivamente de otras tareas y de errores humanos. La automatización es un enfoque iterativo de DevOps. Para automatizar, identifica el paso necesario en el proceso, y crear código con las funciones y bucles adecuados ejecutarlo de la misma manera cada vez. "La parte esencial de cualquier configuración de automatización de CI incluye un sistema de control de versiones, servidor de compilación, y un marco de pruebas automatizado"**
 
-- Ciclo de vida del desarrollo, ¿a qué se refiere?
+- [Ciclo de vida del desarrollo, ¿a qué se refiere?]()
+
+>**El desarrollo de software es un proceso complejo que incluye una variedad de personas con diferentes responsabilidades y habilidades. Ese proceso se llama ciclo de vida del desarrollo de software**
+
 - CI, integración, entrega e implementación continua, ¿son lo mismo?
 - De la codificación a la nube, ¿método adecuado?
 - Contendores Docker y Kubernetes, ¿Qué puedo hacer con ellos?
