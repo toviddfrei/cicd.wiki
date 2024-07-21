@@ -12,7 +12,7 @@ Este contenido lo voy a distribuir en varias secciones:
 
 >**[DevOps](https://github.com/toviddfrei/cicd/wiki/DevOps) es una forma de trabajar que combina desarrollo de software, Dev, y operaciones de TI, Ops, Para acortar el ciclo de vida del desarrollo del sistema y proporcionar una entrega continua con alta calidad de software. [DevOps](https://github.com/toviddfrei/cicd/wiki/DevOps) nos permite crear software de forma colaborativa que sea robusto, entregarlo a alta velocidad, y apoyarlo de forma integrada**
 
-- [¿Qué es la automatización?]()
+- [¿Qué es la automatización?](https://github.com/toviddfrei/cicd/wiki/Automation)
 
 >**La automatización es una función de programación, que permite rutinas continuas y a menudo repetitivas para escalar, detectar errores, y reducir la necesidad de intervención humana. Reduce errores programáticamente concentrándose y ejecutando cada tarea, aislándolos efectivamente de otras tareas y de errores humanos. La automatización es un enfoque iterativo de DevOps. Para automatizar, identifica el paso necesario en el proceso, y crear código con las funciones y bucles adecuados ejecutarlo de la misma manera cada vez. "La parte esencial de cualquier configuración de automatización de CI incluye un sistema de control de versiones, servidor de compilación, y un marco de pruebas automatizado"**
 
