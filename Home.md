@@ -9,7 +9,8 @@ Este contenido lo voy a distribuir en varias secciones:
 >**La integración continua es una práctica recomendada clave en "DevOps". Como primera etapa del proceso de "automatización" en el "ciclo de vida del desarrollo", los desarrolladores integran sus cambios de código de manera temprana y frecuente en un repositorio de código fuente compartido. Este repositorio compartido es la solución para tener demasiadas iteraciones separadas de un software o aplicación en desarrollo al mismo tiempo**
 
 - DevOps, ¿qué es?
-  - ¿De qué Herramientas dispone DevOps?
+- ¿Qué es la automatización?
+- Ciclo de vida del desarrollo, ¿a qué se refiere?
 - CI, integración, entrega e implementación continua, ¿son lo mismo?
 - De la codificación a la nube, ¿método adecuado?
 - Contendores Docker y Kubernetes, ¿Qué puedo hacer con ellos?
