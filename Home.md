@@ -23,12 +23,3 @@ Este contenido lo voy a distribuir en varias secciones:
 - [CD, entrega y despliegue continuo, ¿como llegar aquí?](https://github.com/toviddfrei/cicd/wiki/Delivery-and-deployment-continuous-(CD))
 
 >**Entrega continua y despliegue continuo son dos prácticas de desarrollo de software que ayudan a los equipos a entregar software con mayor frecuencia y fiabilidad. La entrega continua es una práctica de desarrollo de software que automatiza la construcción, prueba, y proceso de implementación de software. Cada cambio en el código se construye, se prueba,y empaquetado para implementaciones. Esto significa que un equipo puede liberar Una nueva versión de su software en cualquier momento con solo presionar un botón. La entrega continua es una buena opción para los equipos que necesitan lanzar software de forma frecuente y confiable. La entrega continua es una combinación de infraestructura automatizada y recursos en la nube que garantizan que se entreguen las actualizaciones a las computadoras de los usuarios apropiados y a los servidores en la nube**
-
-- De la codificación a la nube, ¿método adecuado?
-- Contendores Docker y Kubernetes, ¿Qué puedo hacer con ellos?
-  - ¿Cómo funcionan Docker y Kubernetes?
-- ¿Qué son las pruebas continuas?
-
-
-
-
